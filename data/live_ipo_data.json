@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-05T08:43:52.165661",
+  "scraped_at": "2026-12-05T15:58:42.982477",
   "source": "live",
   "active_ipos": [],
   "upcoming_ipos": [
@@ -203,6 +203,39 @@
     },
     {
       "id": "ipo_007",
+      "company": "Social Worth Technologies",
+      "exchange": "BSE SME",
+      "ipo_type": "SME",
+      "sector": "—",
+      "open_date": "2026-12-10",
+      "close_date": "2026-12-10",
+      "issue_price": 0.0,
+      "issue_size_cr": 0.0,
+      "lot_size": 0,
+      "subscription_status": "Upcoming",
+      "subscription_times": 0.0,
+      "gmp": 8.0,
+      "gmp_percent": 0.0,
+      "lead_manager": "",
+      "registrar": "",
+      "objects": "",
+      "revenue_cr": [],
+      "profit_cr": [],
+      "years": [],
+      "peers": [],
+      "pe_ratio": 0.0,
+      "industry_pe": 0.0,
+      "promoter_holding": 0.0,
+      "listing_date": "",
+      "recommendation": "NEUTRAL",
+      "risk": "Medium",
+      "summary": "Social Worth Technologies IPO open date is December 10, 2026, and the IPO will close on December 14, 2026. Social Worth Technologies IPO is a Book Building issue. The company will raise around  ₹[.] crores via the IPO, which comprises a fresh issue of  ₹750.00 crores and an offer for sale of up to 37,340,400 equity shares with a face value of ₹05 each.",
+      "risks_text": "",
+      "drhp_highlights": "",
+      "detail_url": "https://ipowatch.in/social-worth-technologies-ipo-details/"
+    },
+    {
+      "id": "ipo_008",
       "company": "Yogiraj Powertech",
       "exchange": "BSE SME",
       "ipo_type": "SME",
@@ -235,7 +268,7 @@
       "detail_url": "https://ipowatch.in/yogiraj-powertech-ipo-details/"
     },
     {
-      "id": "ipo_008",
+      "id": "ipo_009",
       "company": "Shreyas Fabtech",
       "exchange": "BSE SME",
       "ipo_type": "SME",
@@ -268,7 +301,7 @@
       "detail_url": "https://ipowatch.in/shreyas-fabtech-ipo-details/"
     },
     {
-      "id": "ipo_009",
+      "id": "ipo_010",
       "company": "Cloud Interiors",
       "exchange": "BSE SME",
       "ipo_type": "SME",
@@ -301,7 +334,7 @@
       "detail_url": "https://ipowatch.in/cloud-interiors-ipo-details/"
     },
     {
-      "id": "ipo_010",
+      "id": "ipo_011",
       "company": "Mother Agri Food",
       "exchange": "BSE SME",
       "ipo_type": "SME",
@@ -334,7 +367,7 @@
       "detail_url": "https://ipowatch.in/mother-agri-food-ipo-details/"
     },
     {
-      "id": "ipo_011",
+      "id": "ipo_012",
       "company": "Sobo Films",
       "exchange": "BSE SME",
       "ipo_type": "SME",
@@ -367,7 +400,7 @@
       "detail_url": "https://ipowatch.in/sobo-films-ipo-details/"
     },
     {
-      "id": "ipo_012",
+      "id": "ipo_013",
       "company": "Aditya Creative Ornaments",
       "exchange": "BSE SME",
       "ipo_type": "SME",
