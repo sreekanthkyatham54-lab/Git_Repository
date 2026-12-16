@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T12:01:28.672177",
+  "scraped_at": "2026-12-16T17:39:39.233639",
   "source": "live",
   "active_ipos": [],
   "upcoming_ipos": [
@@ -302,6 +302,39 @@
     },
     {
       "id": "ipo_010",
+      "company": "Sagar Defence Engineering",
+      "exchange": "BSE SME",
+      "ipo_type": "SME",
+      "sector": "—",
+      "open_date": "2026-12-22",
+      "close_date": "2026-12-22",
+      "issue_price": 98.0,
+      "issue_size_cr": 152.0,
+      "lot_size": 152,
+      "subscription_status": "Upcoming",
+      "subscription_times": 0.0,
+      "gmp": 20.0,
+      "gmp_percent": 20.4,
+      "lead_manager": "",
+      "registrar": "",
+      "objects": "",
+      "revenue_cr": [],
+      "profit_cr": [],
+      "years": [],
+      "peers": [],
+      "pe_ratio": 0.0,
+      "industry_pe": 0.0,
+      "promoter_holding": 62.27,
+      "listing_date": "",
+      "recommendation": "NEUTRAL",
+      "risk": "Medium",
+      "summary": "Sagar Defence Engineering's IPO opens on 22 Dec 2026 and will close on 24 Dec 2026. Sagar Defence Engineering's IPO is a book-building issue. The company is to raise around ₹3,412 crore via an IPO that comprises a fresh issue of ₹1,200.00 crore and an offer for sale of up toTBAequity shares with a face value of ₹2 each.",
+      "risks_text": "",
+      "drhp_highlights": "",
+      "detail_url": "https://ipowatch.in/sagar-defence-engineering-ipo-details/"
+    },
+    {
+      "id": "ipo_011",
       "company": "Harit Industries",
       "exchange": "BSE SME",
       "ipo_type": "SME",
@@ -313,7 +346,7 @@
       "lot_size": 1200,
       "subscription_status": "Upcoming",
       "subscription_times": 0.0,
-      "gmp": 0.0,
+      "gmp": 0,
       "gmp_percent": 0.0,
       "lead_manager": "",
       "registrar": "",
@@ -334,7 +367,7 @@
       "detail_url": "https://ipowatch.in/harit-industries-ipo-details/"
     },
     {
-      "id": "ipo_011",
+      "id": "ipo_012",
       "company": "Apar Advertisers",
       "exchange": "BSE SME",
       "ipo_type": "SME",
@@ -367,7 +400,7 @@
       "detail_url": "https://ipowatch.in/apar-advertisers-ipo-details/"
     },
     {
-      "id": "ipo_012",
+      "id": "ipo_013",
       "company": "Neptune Holidays",
       "exchange": "BSE SME",
       "ipo_type": "SME",
@@ -382,7 +415,7 @@
       "gmp": 0.0,
       "gmp_percent": 0.0,
       "lead_manager": "",
-      "registrar": "",
+      "registrar": "of the issue is Bigshare Services Pvt",
       "objects": "",
       "revenue_cr": [],
       "profit_cr": [],
@@ -400,7 +433,7 @@
       "detail_url": "https://ipowatch.in/neptune-holidays-ipo-details/"
     },
     {
-      "id": "ipo_013",
+      "id": "ipo_014",
       "company": "Ecofuel Systems",
       "exchange": "BSE SME",
       "ipo_type": "SME",
