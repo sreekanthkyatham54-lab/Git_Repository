@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18T06:09:07.186763",
+  "scraped_at": "2026-12-18T13:28:55.626180",
   "source": "live",
   "active_ipos": [],
   "upcoming_ipos": [
@@ -79,7 +79,7 @@
       "close_date": "2026-12-22",
       "issue_price": 142.0,
       "issue_size_cr": 105.0,
-      "lot_size": 0,
+      "lot_size": 105,
       "subscription_status": "Upcoming",
       "subscription_times": 0.0,
       "gmp": 142.0,
@@ -93,11 +93,11 @@
       "peers": [],
       "pe_ratio": 0.0,
       "industry_pe": 0.0,
-      "promoter_holding": 0.0,
+      "promoter_holding": 73.22,
       "listing_date": "",
       "recommendation": "NEUTRAL",
       "risk": "Medium",
-      "summary": "",
+      "summary": "Supreet Chemicals IPO open date is December 22, 2026, and the IPO will close on December 24, 2026. Supreet Chemicals IPO is a book-building issue. The company will raise around ₹400 crores via the IPO, which comprises a fresh issue of ₹400 crores and an offer for sale of up to [.] equity shares with a face value of ₹2 each.",
       "risks_text": "",
       "drhp_highlights": "",
       "detail_url": "https://ipowatch.in/supreet-chemicals-ipo-details/"
@@ -163,7 +163,7 @@
       "listing_date": "",
       "recommendation": "NEUTRAL",
       "risk": "Medium",
-      "summary": "Ecofuel Systems' IPO opening date is December 21, 2026, and the IPO will close on December 23, 2026. Ecofuel Systems IPO is a Book Building issue. The company aims to raise around ₹64.83 crores via an IPO that comprises a fresh issue of ₹64.83 crores and an offer for sale of up to [.] equity shares with a face value of ₹10 each.",
+      "summary": "Established in January 2003, Eco Fuel Systems specializes in trading, distributing, integrating, retrofitting, and testing alternative fuel systems, including LPG, CNG, and LNG conversion kits for three-wheelers, four-wheelers, and heavy-duty vehicles.",
       "risks_text": "",
       "drhp_highlights": "",
       "detail_url": "https://ipowatch.in/ecofuel-systems-ipo-details/"
