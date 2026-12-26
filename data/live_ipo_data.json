@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-25T19:14:44.193367",
+  "scraped_at": "2026-12-26T06:56:17.952983",
   "source": "live",
   "active_ipos": [],
   "upcoming_ipos": [
@@ -16,7 +16,7 @@
       "lot_size": 56,
       "subscription_status": "Upcoming",
       "subscription_times": 0.0,
-      "gmp": 0,
+      "gmp": 0.0,
       "gmp_percent": 0.0,
       "lead_manager": "",
       "registrar": "",
@@ -31,7 +31,7 @@
       "listing_date": "",
       "recommendation": "NEUTRAL",
       "risk": "Medium",
-      "summary": "Transline Technologies' IPO opening date is December 28, 2026, and the IPO will close on December 30, 2026. Transline Technologies IPO is a book-building issue. The company will raise around ₹429.07 crores via the IPO, which comprises a fresh issue of ₹[.] crores and an offer for sale of up to1,61,91,500equity shares with a face value of ₹2 each.",
+      "summary": "Transline Technologies' IPO opening date is December 28, 2026, and the IPO will close on December 30, 2026. Transline Technologies IPO is a book-building issue. The company will raise around ₹429.07 crores via the IPO, which comprises an offer for sale of up to1,61,91,500equity shares with a face value of ₹2 each.",
       "risks_text": "",
       "drhp_highlights": "",
       "detail_url": "https://ipowatch.in/transline-technologies-ipo-details/"
@@ -130,7 +130,7 @@
       "listing_date": "",
       "recommendation": "NEUTRAL",
       "risk": "Medium",
-      "summary": "Conceptia Technologies IPO opening date is December 28, 2026, and the IPO will close on December 30, 2026. Conceptia Technologies IPO is a book-building issue. The company will raise around ₹21.07 crores via the IPO, which comprises a fresh issue of ₹21.07 crores and an offer for sale of up to [.] equity shares with a face value of ₹10 each.",
+      "summary": "Conceptia Technologies IPO opening date is December 28, 2026, and the IPO will close on December 30, 2026. Conceptia Technologies IPO is a book-building issue. The company will raise around ₹21.07 crores via the IPO, which comprises a fresh issue of ₹21.07 crores with a face value of ₹10 each.",
       "risks_text": "",
       "drhp_highlights": "",
       "detail_url": "https://ipowatch.in/conceptia-technologies-ipo-details/"
