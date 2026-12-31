@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-31T07:38:30.363265",
+  "scraped_at": "2026-12-31T14:57:33.720847",
   "source": "live",
   "active_ipos": [],
   "upcoming_ipos": [
@@ -8,7 +8,7 @@
       "company": "Nexa Defence (I)",
       "exchange": "NSE Emerge",
       "ipo_type": "SME",
-      "sector": "—",
+      "sector": "Enterprises under the Ministry of Defence",
       "open_date": "2027-01-07",
       "close_date": "2027-01-07",
       "issue_price": 125.0,
@@ -27,7 +27,7 @@
       "peers": [],
       "pe_ratio": 0.0,
       "industry_pe": 0.0,
-      "promoter_holding": 91.0,
+      "promoter_holding": 65.48,
       "listing_date": "",
       "recommendation": "NEUTRAL",
       "risk": "Medium",
